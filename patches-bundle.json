@@ -1,0 +1,8 @@
+{
+  "created_at": "2026-12-25T11:48:00",
+  "description": "Instagram & Instagram Lite bridge v1.7.22 (per-clone/batch DeviceSpoofer, GET_PHONE_ID isolation, human /warmup, and Story/Post/Reel /upload_media endpoints).",
+  "download_url": "https://github.com/jarif098/pp_prp/releases/download/v1.7.22/patches-1.7.22.mpp",
+  "signature_download_url": "",
+  "version": "1.7.22",
+  "public_key": "jUJZDs270StPJSIZ5KsoL1uPrFnrTGZMKgAtf/FxdQE="
+}
