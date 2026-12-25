@@ -1,8 +1,7 @@
 {
-  "created_at": "2026-12-25T11:48:00",
-  "description": "Instagram & Instagram Lite bridge v1.7.22 (per-clone/batch DeviceSpoofer, GET_PHONE_ID isolation, human /warmup, and Story/Post/Reel /upload_media endpoints).",
-  "download_url": "https://github.com/jarif098/pp_prp/releases/download/v1.7.22/patches-1.7.22.mpp",
+  "created_at": "2026-12-25T14:27:40",
+  "description": "## 1.0.0 (2026-12-25)\n\n### 🐛 Bug Fixes\n\n* **ci:** remove README.md dependency from semantic-release ([d01bce6](https://github.com/jarif098/pp_prp/commit/d01bce62ce32c943c5ed47c0ecafd9dff0d2295c))\n\n### ✨ New Features\n\n* **instagram:** per-clone device fingerprint, /comment, /save, /edit_profile, /upload_story, and /note ([be76522](https://github.com/jarif098/pp_prp/commit/be7652239e42d8ce81b8374cc2240b77e1c6c60c))",
+  "download_url": "https://github.com/jarif098/pp_prp/releases/download/v1.0.0/patches-1.0.0.mpp",
   "signature_download_url": "",
-  "version": "1.7.22",
-  "public_key": "jUJZDs270StPJSIZ5KsoL1uPrFnrTGZMKgAtf/FxdQE="
+  "version": "1.0.0"
 }

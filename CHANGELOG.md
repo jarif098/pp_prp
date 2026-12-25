@@ -1,3 +1,13 @@
+## 1.0.0 (2026-12-25)
+
+### 🐛 Bug Fixes
+
+* **ci:** remove README.md dependency from semantic-release ([d01bce6](https://github.com/jarif098/pp_prp/commit/d01bce62ce32c943c5ed47c0ecafd9dff0d2295c))
+
+### ✨ New Features
+
+* **instagram:** per-clone device fingerprint, /comment, /save, /edit_profile, /upload_story, and /note ([be76522](https://github.com/jarif098/pp_prp/commit/be7652239e42d8ce81b8374cc2240b77e1c6c60c))
+
 ## [1.4.0](https://github.com/southstar21dev/southstar21-patches/compare/v1.3.0...v1.4.0) (2026-11-24)
 
 ### 🐛 Bug Fixes
