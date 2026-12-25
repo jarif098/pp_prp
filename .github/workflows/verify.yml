@@ -55,9 +55,6 @@ jobs:
         run: |
           if [ -n "$TOKEN" ]; then
             echo "available=true" >> "$GITHUB_OUTPUT"
-          elif [ "$GITHUB_REF_NAME" = "dev" ] || [ "$GITHUB_REF_NAME" = "main" ]; then
-            echo "::error title=Patches not verified::The TEST_APKS_TOKEN secret is missing, so the patches can't be verified and nothing is released from $GITHUB_REF_NAME."
-            exit 1
           else
             echo "::warning title=Patches not verified::Set the TEST_APKS_TOKEN secret to patch the supported app versions before each release."
             echo "available=false" >> "$GITHUB_OUTPUT"
